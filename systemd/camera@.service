@@ -1,0 +1,17 @@
+[Unit]
+Description=Enregistrement camera %i
+Requires=nouvelle-session.service
+After=nouvelle-session.service network-online.target
+StopPropagatedFrom=nouvelle-session.service
+
+[Service]
+Type=simple
+User=nicolasmainsant
+ExecStart=/home/nicolasmainsant/camrec/record_cam.sh %i
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

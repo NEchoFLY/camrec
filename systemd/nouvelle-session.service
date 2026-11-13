@@ -1,0 +1,8 @@
+[Unit]
+Description=Cree le dossier de la nouvelle seance
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+User=nicolasmainsant
+ExecStart=/home/nicolasmainsant/camrec/nouvelle_session.sh
