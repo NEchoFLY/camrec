@@ -1,0 +1,12 @@
+[Unit]
+Description=Bouton d'extinction de la page web
+
+[Service]
+Type=simple
+User=nicolasmainsant
+ExecStart=/usr/bin/python3 /home/nicolasmainsant/camrec/extinction_web.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
